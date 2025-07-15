@@ -19,7 +19,7 @@ La función millis() es una función muy utilizada en la programación de microc
 ## Función MILLIS() en microcontroladores PIC
 En los microcontroladores PIC (como el 16F877A), no existe una función millis() incorporada como en Arduino, pero se puede implementar manualmente usando un Timer y una interrupción para llevar la cuenta del tiempo transcurrido en milisegundos.
 
-## Implementación de millis() en un PIC 16F877A
+## Implementación de millis() en un PIC 16F877A programado en pic C compiler
 Para crear una función similar a millis(), se tiene que configurar un Timer (por ejemplo, el Timer0 o el Timer1) y una interrupción por desbordamiento para incrementar un contador global de milisegundos.
 ```c
 uint32_t milisegundos = 0;   //Contador global de milisegundos
